@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T11:00:15Z",
+  "Updated": "2026-12-08T11:09:40Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1204,7 +1204,7 @@
       },
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.0.5",
+      "Version": "1.0.6",
       "Price": "10 zł / miesiąc",
       "Color": "#3B9CFF",
       "Featured": true,
@@ -1224,8 +1224,8 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Pomiar Auto: kliknięcie otworu lub wałka – średnica i głębokość; płaskiej ściany – grubość blachy; dwie ściany – odstęp prostopadły albo kąt; dwa otwory – rozstaw osi\n• Przyciąganie do narożników, krawędzi (rantów) i środków otworów; odległość prostopadła do krawędzi i ściany z linią pomocniczą\n• Podświetlenie ściany i podpowiedź pod kursorem przed kliknięciem\n• Poprawka: duży model otwierany na inny nie znika",
-        "en": "• Auto measure: holes (diameter, depth), sheet thickness, face spacing / angle, hole spacing\n• Snapping to corners, edges and hole centres; perpendicular distance\n• Fix: large model no longer disappears",
+        "pl": "• Średnica jednym kliknięciem: otwór, wałek albo okrągła krawędź (np. brzeg otworu w blasze) – od razu ⌀, promień, środek i głębokość; 3 punkty tylko gdy to nie okrąg\n• Pomiar Auto: kliknięcie otworu lub wałka – średnica i głębokość; płaskiej ściany – grubość blachy; dwie ściany – odstęp prostopadły albo kąt; dwa otwory – rozstaw osi\n• Przyciąganie do narożników, krawędzi (rantów) i środków otworów; odległość prostopadła do krawędzi i ściany z linią pomocniczą\n• Podświetlenie ściany i podpowiedź pod kursorem przed kliknięciem\n• Poprawka: duży model otwierany na inny nie znika",
+        "en": "• One-click diameter: hole, shaft or round edge\n• Auto measure: holes (diameter, depth), sheet thickness, face spacing / angle, hole spacing\n• Snapping to corners, edges and hole centres; perpendicular distance\n• Fix: large model no longer disappears",
         "ro": "• Măsurare automată: găuri, grosime tablă, distanțe",
         "de": "• Automatisches Messen: Bohrungen, Blechdicke, Abstände"
       },
@@ -1233,10 +1233,10 @@
         
       ],
       "Date": "2026-12-08",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.5/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.6/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "c6d77824611df71ea8504ec0eacd23af62e820addc559967ea0ca342c82ff49a",
-      "Size": 4067132,
+      "Sha256": "c2096c3e2931b1c68d93e541db36b05afd58996a861bcf696ca81e26f694eb28",
+      "Size": 4068590,
       "Args": null,
       "UninstallName": null,
       "Website": null,
