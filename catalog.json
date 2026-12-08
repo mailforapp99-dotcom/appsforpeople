@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T09:16:29Z",
+  "Updated": "2026-12-08T09:17:51Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -309,19 +309,19 @@
       "Name": "Teczka – przeglądarka PDF",
       "Publisher": "AppsForPeople",
       "Category": "Biuro",
-      "Version": "1.1.23",
-      "Date": "2026-11-23",
+      "Version": "1.1.24",
+      "Date": "2026-12-08",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-podglad-v1.1.23/TeczkaPodglad.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-podglad-v1.1.24/TeczkaPodglad.zip",
       "FileName": "TeczkaPodglad.zip",
-      "Sha256": "c89bacdce94c54ad1702eff795dadaff3ea6cbc9265945c907907478abb602d7",
-      "Size": 4538941,
+      "Sha256": "bb17fcaa1d273ca25334e11bea1bf995c7da1449cd7633174c3f4bfcd2058cdc",
+      "Size": 4546701,
       "Args": null,
       "Launch": "TeczkaPodglad.exe",
       "UninstallName": null,
       "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka-podglad/icon.png?v=639305082992577599",
       "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka-podglad/shot-20261123084953-1.jpg"
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka-podglad/shot-20261208091632-1.jpg"
       ],
       "Price": "",
       "Website": null,
@@ -349,10 +349,10 @@
         "de": "Teczka – PDF-Betrachter öffnet PDF-Dokumente per Doppelklick wie Adobe Reader, aber ohne Werbung, Konten oder Ballast. Alle Seiten untereinander scrollen, mit Strg+Mausrad zoomen, das ganze Dokument durchsuchen (Strg+F), drucken (Strg+P) und Text kopieren. Öffnet auch passwortgeschützte PDFs.\n\nDas Programm ist völlig kostenlos und läuft nur auf Ihrem Computer. Text korrigieren, unterschreiben oder Dateien zusammenfügen? „PDF bearbeiten“ klicken – die Bearbeitung gibt es im Programm Teczka (mit Lizenz)."
       },
       "Changelog": {
-        "pl": "• Przeglądarka zostaje całkowicie darmowa\n• „Edytuj PDF” – edycja jest w Teczce PRO (13 zł / miesiąc albo 109 zł / rok); przycisk prowadzi do zakupu",
-        "en": "• The viewer stays completely free\n• “Edit PDF” – editing is in Teczka PRO (13 PLN / month or 109 PLN / year); the button leads to the purchase",
-        "ro": "• Vizualizatorul rămâne complet gratuit\n• „Editează PDF” – editarea este în Teczka PRO",
-        "de": "• Der Viewer bleibt komplett kostenlos\n• „PDF bearbeiten“ – Bearbeitung in Teczka PRO"
+        "pl": "• Zaznaczanie tekstu w podglądzie PDF: przeciągnij myszą po tekście i skopiuj Ctrl+C (dwuklik zaznacza słowo, Ctrl+A – całą stronę)\n• Odnośniki działają: kliknięcie w spis treści, odsyłacz na schemacie albo numer strony przenosi we wskazane miejsce, przycisk ← (Alt+←) wraca; adresy www otwierają się po potwierdzeniu\n• Pełny ekran = strona po stronie: widać całą stronę, a jeden ruch kółka przenosi na następną (przełącznik obok „Do szerokości”)\n• Edytor PDF: kółko myszy przewija kartkę i przechodzi do następnej strony",
+        "en": "• Select text in the PDF viewer: drag over text and copy with Ctrl+C (double-click selects a word, Ctrl+A the whole page)\n• Links work: clicking a table of contents entry, a cross-reference on a schematic or a page number takes you there; ← (Alt+←) goes back; web addresses open after confirmation\n• Full screen = page by page: the whole page is visible and one wheel step turns to the next page\n• PDF editor: the mouse wheel scrolls the page and moves on to the next one",
+        "ro": "• Selectarea textului în vizualizator: trage peste text și copiază cu Ctrl+C\n• Linkurile funcționează (cuprins, trimiteri pe scheme); ← revine\n• Ecran complet = pagină cu pagină\n• Editor PDF: rotița derulează și trece la pagina următoare",
+        "de": "• Text im PDF-Viewer markieren und mit Strg+C kopieren\n• Links funktionieren (Inhaltsverzeichnis, Querverweise in Schaltplänen); ← zurück\n• Vollbild = Seite für Seite\n• PDF-Editor: Mausrad blättert zur nächsten Seite"
       }
     },
     {
