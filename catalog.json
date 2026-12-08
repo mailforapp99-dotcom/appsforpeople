@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T11:41:28Z",
+  "Updated": "2026-12-08T13:54:59Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.1.1",
+      "Version": "1.3.0",
       "Date": "2026-12-08",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.1.1/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.3.0/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "ee2554476b0270115a908770eaee5eb0466b3e8bbe10125d8030718a13dbc47d",
-      "Size": 39371746,
+      "Sha256": "95a90c12329aef79b13544b5cfca75617273d34924cfcc496240229737b7fa48",
+      "Size": 39488997,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1232,16 +1232,16 @@
         "de": "Schneller STEP-/IGES-Betrachter ohne Internet."
       },
       "Description": {
-        "pl": "Otwiera pliki STEP (.stp, .step), IGES i BREP bez internetu – model nie opuszcza komputera. Startuje z Windows i czeka przy zegarze, więc dwuklik na pliku z pulpitu otwiera model od razu, a ten sam plik (ta sama nazwa, rozmiar i data) wczytuje się z pamięci w ułamku sekundy przez 30 dni. Duże złożenia (linie, hale) najpierw pokazują szybki podgląd, a dokładny model liczy się równolegle na drugim rdzeniu; program korzysta z wydajnej karty graficznej.\n\nSterowanie jak w Autodesk Viewer: lewy – obrót, prawy/środkowy – przesuwanie, kółko – przybliżanie do kursora, dwuklik – punkt obrotu, kostka widoków w rogu. Drzewo złożenia (topologia maszyny) z wyszukiwaniem, ukrywaniem i pokazywaniem tylko wybranej części.\n\nW licencji (10 zł / mies., 89 zł / rok, 7 dni za darmo): pomiary – odległość z przyciąganiem do narożników, średnica z 3 punktów, kąt, mierzenie tylko zaznaczonej części; przekrój X/Y/Z, rozsunięcie złożenia, zapis obrazu PNG.",
+        "pl": "Otwiera pliki STEP (.stp, .step), IGES i BREP bez internetu – model nie opuszcza komputera. Startuje z Windows i czeka przy zegarze, więc dwuklik na pliku z pulpitu otwiera model od razu, a ten sam plik (ta sama nazwa, rozmiar i data) wczytuje się z pamięci w ułamku sekundy przez 30 dni. Duże złożenia (linie, hale) najpierw pokazują szybki podgląd, a dokładny model liczy się równolegle na drugim rdzeniu; program korzysta z wydajnej karty graficznej.\n\nSterowanie jak w Autodesk Viewer: lewy – obrót, prawy/środkowy – przesuwanie, kółko – przybliżanie do kursora, dwuklik – punkt obrotu, kostka widoków w rogu. Drzewo złożenia (topologia maszyny) z wyszukiwaniem, ukrywaniem i pokazywaniem tylko wybranej części.\n\nW licencji (10 zł / mies., 89 zł / rok, 7 dni za darmo): pomiary – odległość z przyciąganiem do narożników, średnica z 3 punktów, kąt, mierzenie tylko zaznaczonej części; przekrój X/Y/Z, rozsunięcie złożenia, zapis obrazu PNG.\n\nNarzędzia (licencja): BOM do Excela i PDF, porównanie wersji, kolizje, masa i środek ciężkości, rozwinięcie blachy i DXF, notatki ze zdjęciami i raport PDF, zapisane widoki, animacja montażu z filmem, udostępnienie modelu jako plik HTML, szukanie modeli na dysku, karta serwisowa części.",
         "en": "Opens STEP, IGES and BREP files offline – the model never leaves your PC. Starts with Windows, double-click opens instantly, the same file reloads from memory for 30 days. Large assemblies show a fast preview first while the precise model is computed in parallel.\n\nAutodesk-Viewer-style controls, view cube, assembly tree with search, hide and isolate.\n\nLicence: measuring (distance with snapping, 3-point diameter, angle, selected part only), section, exploded view, PNG export.",
         "ro": "Deschide STEP, IGES și BREP fără internet. Măsurători, secțiune, arbore asamblare.",
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Tryb wyboru pod prawym przyciskiem: komponent (podzespół) / część / bryła / ściana (Alt+1…4, W)\n• Izoluj, Izoluj komponent, Zaznacz podobne (np. wszystkie takie same śruby), Ukryj podobne\n• Silnik natywny 64-bit dla wielkich złożeń (setki MB) – bez limitu pamięci okna, wynik zapamiętany na dysku (drugie otwarcie od razu)\n• Pliki Inventora IPT i IAM (przez Inventor zainstalowany na komputerze)\n• Nowe formaty: STL, OBJ, PLY, 3MF, glTF/GLB, FBX, DAE, 3DS, AMF\n• Dziennik wczytywania (Ustawienia → Dziennik i silnik)\n• Gdy złożenie się nie wczyta – jasny komunikat i „Kopiuj szczegóły”",
-        "en": "• Selection mode: component / part / body / face; isolate; select similar\n• Native 64-bit engine for huge assemblies\n• Inventor IPT / IAM (via installed Inventor)\n• STL, OBJ, PLY, 3MF, glTF, FBX, DAE, 3DS, AMF\n• Loading log",
-        "ro": "• Motor nativ pentru ansambluri mari, IPT/IAM, STL, OBJ…",
-        "de": "• Native Engine für große Baugruppen, IPT/IAM, STL, OBJ…"
+        "pl": "• Nowe menu 🧰 Narzędzia:\n• Lista materiałów (BOM) do Excela (CSV) i PDF\n• Porównanie dwóch wersji modelu – dodane, usunięte, przesunięte, zmienione części w kolorach + raport\n• Kolizje części (dokładne, na trójkątach) z tolerancją\n• Masa i środek ciężkości z materiałami (stal, aluminium, tworzywa…)\n• Blacha: rozwinięcie z gięć (współczynnik K) i DXF konturu do lasera\n• Notatki-pinezki ze zdjęciem, zapisane pomiary i raport PDF\n• Zapisane widoki (kamera, ukryte części, przekrój)\n• Animacja montażu/demontażu i nagranie filmu\n• Udostępnianie modelu jako jeden plik HTML (otwiera się w każdej przeglądarce)\n• Szukanie modeli i części na dysku (indeks folderów)\n• Karta serwisowa części: kod, producent, dokumentacja, zamówienie e-mailem",
+        "en": "• New Tools menu: BOM (CSV/PDF), version compare, clash detection, mass \u0026 centre of gravity, sheet unfold + DXF, notes \u0026 PDF report, saved views, assembly animation + video, share as HTML, disk search, service card",
+        "ro": "• Meniu Instrumente nou: BOM, comparare versiuni, coliziuni, masă, desfășurare tablă + DXF, note și raport PDF, vederi, animație, partajare HTML, căutare pe disc, fișă service",
+        "de": "• Neues Werkzeug-Menü: Stückliste, Versionsvergleich, Kollisionen, Masse und Schwerpunkt, Blechabwicklung + DXF, Notizen und PDF-Bericht, Ansichten, Montageanimation, HTML-Freigabe, Festplattensuche, Servicekarte"
       }
     }
   ],
