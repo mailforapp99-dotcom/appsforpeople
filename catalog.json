@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T09:17:51Z",
+  "Updated": "2026-12-08T09:18:22Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -728,20 +728,20 @@
       "Name": "Zrzut i Schowek",
       "Publisher": "AppsForPeople",
       "Category": "Biuro",
-      "Version": "1.0.16",
-      "Date": "2026-11-22",
+      "Version": "1.1.0",
+      "Date": "2026-12-08",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/zrzut-v1.0.16/Zrzut.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/zrzut-v1.1.0/Zrzut.zip",
       "FileName": "Zrzut.zip",
-      "Sha256": "e1fbb31e94684527376ce8d36f283708e7a7792b2a5bd971cb7b3ce715da38ff",
-      "Size": 836223,
+      "Sha256": "bd11692aa2feab0ca92d96cbc0fc342298b1b0f1b866baef53b32a7a7f78f648",
+      "Size": 853744,
       "Args": null,
       "Launch": "Zrzut.exe",
       "UninstallName": null,
       "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/icon.png?v=639306251183973058",
       "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261122204913-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261122204915-2.jpg"
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091753-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091756-2.jpg"
       ],
       "Price": "",
       "Website": null,
@@ -769,10 +769,10 @@
         "de": "Zrzut wählt einen Bildschirmbereich; Pfeile und Text hinzufügen, kopieren oder als PNG speichern.\n\nAußerdem dabei: Verpixeln, nummerierte Schritte und Schritt-für-Schritt-PDF."
       },
       "Changelog": {
-        "pl": "• Program jest teraz całkowicie darmowy – wszystkie funkcje bez licencji i bez limitów",
-        "en": "• The app is now completely free – every feature, no licence and no limits",
-        "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
-        "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
+        "pl": "• Kliknięcie ikony przy zegarze (i ikony przypiętej do paska zadań) od razu robi zrzut zaznaczonego miejsca\n• Może zastąpić Wycinek Windows: klawisz PrtScn i Win+Shift+S otwierają Zrzut (włączasz na stronie „Zrób zrzut”), Alt+PrtScn – aktywne okno\n• Zaznaczanie jak w Wycinku: prostokąt, okno, dowolny kształt, cały ekran\n• Zrzut od razu w schowku – wklejasz Ctrl+V; każda poprawka też trafia do schowka; automatyczny zapis w Obrazy\\Zrzuty ekranu\n• Okno podglądu i edycji: pióro, zakreślacz, strzałka, ramka, tekst, zamazanie, numery, przycinanie, kolory, cofnij/ponów, Zapisz i Zapisz jako\n• „Edytuj w Paint”: po zapisaniu w Paincie zmiany wracają do podglądu i do schowka",
+        "en": "• Clicking the tray icon (or the icon pinned to the taskbar) takes a snip of a selected area right away\n• Can replace Snipping Tool: PrtScn and Win+Shift+S open Zrzut (turn on in “Take a screenshot”), Alt+PrtScn – active window\n• Rectangle, window, freeform and full-screen snips\n• The snip is on the clipboard at once – paste with Ctrl+V; every edit is copied too; auto-save to Pictures\\Screenshots\n• Preview and edit window: pen, highlighter, arrow, box, text, blur, numbers, crop, colours, undo/redo, Save and Save as\n• “Edit in Paint”: once saved in Paint, the changes come back to the preview and the clipboard",
+        "ro": "• Clic pe pictograma din bară = captură imediată\n• Poate înlocui Instrumentul de decupare (PrtScn, Win+Shift+S)\n• Dreptunghi, fereastră, formă liberă, ecran complet\n• Captura e imediat în clipboard; salvare automată\n• Editare: stilou, marcator, săgeată, text, decupare; „Editează în Paint”",
+        "de": "• Klick auf das Tray-Symbol = sofort ein Ausschnitt\n• Kann das Snipping Tool ersetzen (Druck, Win+Umschalt+S)\n• Rechteck, Fenster, Freihand, Vollbild\n• Sofort in der Zwischenablage; automatisches Speichern\n• Bearbeiten: Stift, Textmarker, Pfeil, Text, Zuschneiden; „In Paint bearbeiten“"
       }
     },
     {
