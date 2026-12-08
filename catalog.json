@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T10:05:09Z",
+  "Updated": "2026-12-08T10:21:35Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1204,7 +1204,7 @@
       },
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.0.2",
+      "Version": "1.0.3",
       "Price": "10 zł / miesiąc",
       "Color": "#3B9CFF",
       "Featured": true,
@@ -1224,19 +1224,19 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Poprawione otwieranie plików z dysku („Failed to fetch”)\n• Licencja i ID komputera widoczne od razu na ekranie startowym i w pasku\n• Projekty – grupowanie modeli",
-        "en": "• Fixed opening files (\"Failed to fetch\")\n• Licence and computer ID visible on the start screen\n• Projects",
-        "ro": "• Deschiderea fișierelor reparată\n• Proiecte",
-        "de": "• Öffnen von Dateien behoben\n• Projekte"
+        "pl": "• Ekran główny jak Eksplorator: foldery (także w folderach), kafelki z podglądem modelu, prawy przycisk – nowy folder, zmiana nazwy, przenoszenie, usuwanie; przeciąganie modeli do folderów\n• Prawy przycisk na modelu: ukryj, pokaż tylko to, pokaż wszystko, przybliż, ściana jako góra / przód\n• Orientacja modelu: która oś jest górą, obrót wokół pionu, wskazanie ściany jako góry lub przodu – zapamiętywana dla pliku\n• Nowy obrót: wokół punktu pod kursorem, bez przewracania modelu\n• Postęp wczytywania: procenty, etapy, czas do końca, przycisk Anuluj\n• Licencja i ID komputera na ekranie głównym\n• Poprawione otwieranie plików z dysku („Failed to fetch”)",
+        "en": "• Explorer-style home screen with folders and thumbnails\n• Right-click menu on the model: hide, isolate, show all\n• Model orientation (up / front)\n• Orbit around the point under the cursor\n• Loading progress with percent and stages\n• Licence and computer ID on the home screen\n• Fixed \"Failed to fetch\"",
+        "ro": "• Foldere, miniaturi, meniu clic dreapta, orientare, progres încărcare",
+        "de": "• Ordner, Vorschaubilder, Rechtsklickmenü, Ausrichtung, Ladefortschritt"
       },
       "Shots": [
         
       ],
       "Date": "2026-12-08",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.2/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.3/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "dbeeaa5c908d517daff40d830cbbcbf1e0377043c03e49b845b9040a6d14726a",
-      "Size": 4047910,
+      "Sha256": "6da15a19357a7644cd27b36e8389521f14f3e0dd6c80f08351740c4d4211cdbd",
+      "Size": 4059313,
       "Args": null,
       "UninstallName": null,
       "Website": null,
