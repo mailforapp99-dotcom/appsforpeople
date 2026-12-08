@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T11:33:56Z",
+  "Updated": "2026-12-08T11:41:28Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.1.0",
+      "Version": "1.1.1",
       "Date": "2026-12-08",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.1.0/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.1.1/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "9cb571a626832d623fc841a586493a91252d63a8414285ffd56c67a424374078",
-      "Size": 39369243,
+      "Sha256": "ee2554476b0270115a908770eaee5eb0466b3e8bbe10125d8030718a13dbc47d",
+      "Size": 39371746,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,8 +1238,8 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Silnik natywny 64-bit dla wielkich złożeń (setki MB) – bez limitu pamięci okna, wynik zapamiętany na dysku (drugie otwarcie od razu)\n• Pliki Inventora IPT i IAM (przez Inventor zainstalowany na komputerze)\n• Nowe formaty: STL, OBJ, PLY, 3MF, glTF/GLB, FBX, DAE, 3DS, AMF\n• Dziennik wczytywania (Ustawienia → Dziennik i silnik)\n• Gdy złożenie się nie wczyta – jasny komunikat i „Kopiuj szczegóły”",
-        "en": "• Native 64-bit engine for huge assemblies\n• Inventor IPT / IAM (via installed Inventor)\n• STL, OBJ, PLY, 3MF, glTF, FBX, DAE, 3DS, AMF\n• Loading log",
+        "pl": "• Tryb wyboru pod prawym przyciskiem: komponent (podzespół) / część / bryła / ściana (Alt+1…4, W)\n• Izoluj, Izoluj komponent, Zaznacz podobne (np. wszystkie takie same śruby), Ukryj podobne\n• Silnik natywny 64-bit dla wielkich złożeń (setki MB) – bez limitu pamięci okna, wynik zapamiętany na dysku (drugie otwarcie od razu)\n• Pliki Inventora IPT i IAM (przez Inventor zainstalowany na komputerze)\n• Nowe formaty: STL, OBJ, PLY, 3MF, glTF/GLB, FBX, DAE, 3DS, AMF\n• Dziennik wczytywania (Ustawienia → Dziennik i silnik)\n• Gdy złożenie się nie wczyta – jasny komunikat i „Kopiuj szczegóły”",
+        "en": "• Selection mode: component / part / body / face; isolate; select similar\n• Native 64-bit engine for huge assemblies\n• Inventor IPT / IAM (via installed Inventor)\n• STL, OBJ, PLY, 3MF, glTF, FBX, DAE, 3DS, AMF\n• Loading log",
         "ro": "• Motor nativ pentru ansambluri mari, IPT/IAM, STL, OBJ…",
         "de": "• Native Engine für große Baugruppen, IPT/IAM, STL, OBJ…"
       }
