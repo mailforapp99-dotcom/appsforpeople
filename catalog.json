@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T09:58:35Z",
+  "Updated": "2026-12-08T10:05:09Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -83,6 +83,9 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/porzadek-v1.0.21/Porzadek.zip",
       "FileName": "Porzadek.zip",
@@ -90,9 +93,6 @@
       "Size": 199728,
       "Args": "",
       "UninstallName": "",
-      "Shots": [
-        
-      ],
       "Website": "",
       "Page": null,
       "BuyUrl": null,
@@ -134,6 +134,9 @@
         "ro": "• Comandă licența prin transfer sau BLIK direct din aplicație (fila PRO) – licența vine singură după plată\n• Opiekun are din nou versiune PRO: 13 PLN / lună sau 109 PLN / an. Protecția de bază rămâne gratuită",
         "de": "• Lizenz per Überweisung oder BLIK direkt im Programm bestellen (Reiter PRO) – die Lizenz kommt nach Zahlung von selbst\n• Opiekun hat wieder eine PRO-Version: 13 PLN / Monat oder 109 PLN / Jahr. Der Grundschutz bleibt kostenlos"
       },
+      "Shots": [
+        
+      ],
       "Date": "2026-11-23",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/opiekun-v1.2.22/Opiekun.zip",
       "FileName": "Opiekun.zip",
@@ -141,9 +144,6 @@
       "Size": 435631,
       "Args": "",
       "UninstallName": "",
-      "Shots": [
-        
-      ],
       "Website": "",
       "Page": null,
       "BuyUrl": null,
@@ -185,6 +185,9 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/straznik-v1.0.21/Straznik.zip",
       "FileName": "Straznik.zip",
@@ -192,9 +195,6 @@
       "Size": 226885,
       "Args": "",
       "UninstallName": "Strażnik",
-      "Shots": [
-        
-      ],
       "Website": "",
       "Page": null,
       "BuyUrl": null,
@@ -236,6 +236,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204718-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204720-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204722-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/lacze-v1.0.21/Lacze.zip",
       "FileName": "Lacze.zip",
@@ -243,11 +248,6 @@
       "Size": 949491,
       "Args": "",
       "UninstallName": "",
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204718-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204720-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/lacze/shot-20261122204722-3.jpg"
-      ],
       "Website": "",
       "Page": null,
       "BuyUrl": null,
@@ -289,6 +289,9 @@
         "ro": "• Comandă licența prin transfer sau BLIK direct din aplicație (fila PRO) – licența vine singură după plată\n• Opiekun are din nou versiune PRO: 13 PLN / lună sau 109 PLN / an. Protecția de bază rămâne gratuită",
         "de": "• Lizenz per Überweisung oder BLIK direkt im Programm bestellen (Reiter PRO) – die Lizenz kommt nach Zahlung von selbst\n• Opiekun hat wieder eine PRO-Version: 13 PLN / Monat oder 109 PLN / Jahr. Der Grundschutz bleibt kostenlos"
       },
+      "Shots": [
+        
+      ],
       "Date": "2026-11-23",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/opiekun-dziecko-v1.2.22/OpiekunDlaDziecka.zip",
       "FileName": "OpiekunDlaDziecka.zip",
@@ -296,9 +299,6 @@
       "Size": 435322,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -340,6 +340,9 @@
         "ro": "• Selectarea textului în vizualizator: trage peste text și copiază cu Ctrl+C\n• Linkurile funcționează (cuprins, trimiteri pe scheme); ← revine\n• Ecran complet = pagină cu pagină\n• Editor PDF: rotița derulează și trece la pagina următoare",
         "de": "• Text im PDF-Viewer markieren und mit Strg+C kopieren\n• Links funktionieren (Inhaltsverzeichnis, Querverweise in Schaltplänen); ← zurück\n• Vollbild = Seite für Seite\n• PDF-Editor: Mausrad blättert zur nächsten Seite"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka-podglad/shot-20261208091632-1.jpg"
+      ],
       "Date": "2026-12-08",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-podglad-v1.1.24/TeczkaPodglad.zip",
       "FileName": "TeczkaPodglad.zip",
@@ -347,9 +350,6 @@
       "Size": 4546701,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka-podglad/shot-20261208091632-1.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -391,6 +391,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204820-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204822-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204824-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/rachunki-v1.0.15/Rachunki.zip",
       "FileName": "Rachunki.zip",
@@ -398,11 +403,6 @@
       "Size": 816470,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204820-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204822-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/rachunki/shot-20261122204824-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -444,6 +444,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204555-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204557-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204559-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/auto-v1.0.15/Auto.zip",
       "FileName": "Auto.zip",
@@ -451,11 +456,6 @@
       "Size": 904936,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204555-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204557-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/auto/shot-20261122204559-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -497,6 +497,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204605-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204607-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204609-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/automatyk-v1.0.16/Automatyk.zip",
       "FileName": "Automatyk.zip",
@@ -504,11 +509,6 @@
       "Size": 1027931,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204605-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204607-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/automatyk/shot-20261122204609-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -550,6 +550,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204708-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204710-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204712-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/godziny-v1.0.16/Godziny.zip",
       "FileName": "Godziny.zip",
@@ -557,11 +562,6 @@
       "Size": 963378,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204708-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204710-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/godziny/shot-20261122204712-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -603,6 +603,9 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/porty-v1.0.15/Porty.zip",
       "FileName": "Porty.zip",
@@ -610,9 +613,6 @@
       "Size": 200230,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -654,6 +654,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204830-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204832-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204833-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/ramki-v1.0.16/Ramki.zip",
       "FileName": "Ramki.zip",
@@ -661,11 +666,6 @@
       "Size": 798538,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204830-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204832-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ramki/shot-20261122204833-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -707,6 +707,10 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/tabliczka/shot-20261122204852-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/tabliczka/shot-20261122204854-2.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/tabliczka-v1.0.15/Tabliczka.zip",
       "FileName": "Tabliczka.zip",
@@ -714,10 +718,6 @@
       "Size": 815646,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/tabliczka/shot-20261122204852-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/tabliczka/shot-20261122204854-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -759,6 +759,10 @@
         "ro": "• Clic pe pictograma din bară = captură imediată\n• Poate înlocui Instrumentul de decupare (PrtScn, Win+Shift+S)\n• Dreptunghi, fereastră, formă liberă, ecran complet\n• Captura e imediat în clipboard; salvare automată\n• Editare: stilou, marcator, săgeată, text, decupare; „Editează în Paint”",
         "de": "• Klick auf das Tray-Symbol = sofort ein Ausschnitt\n• Kann das Snipping Tool ersetzen (Druck, Win+Umschalt+S)\n• Rechteck, Fenster, Freihand, Vollbild\n• Sofort in der Zwischenablage; automatisches Speichern\n• Bearbeiten: Stift, Textmarker, Pfeil, Text, Zuschneiden; „In Paint bearbeiten“"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091753-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091756-2.jpg"
+      ],
       "Date": "2026-12-08",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/zrzut-v1.1.0/Zrzut.zip",
       "FileName": "Zrzut.zip",
@@ -766,10 +770,6 @@
       "Size": 853744,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091753-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zrzut/shot-20261208091756-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -811,6 +811,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204729-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204731-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204733-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/najem-v1.0.15/Najem.zip",
       "FileName": "Najem.zip",
@@ -818,11 +823,6 @@
       "Size": 887014,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204729-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204731-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/najem/shot-20261122204733-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -864,6 +864,10 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ekran/shot-20261122204643-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ekran/shot-20261122204645-2.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/ekran-v1.0.15/Ekran.zip",
       "FileName": "Ekran.zip",
@@ -871,10 +875,6 @@
       "Size": 788346,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ekran/shot-20261122204643-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ekran/shot-20261122204645-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -916,6 +916,9 @@
         "ro": "• Comandă licența prin transfer sau BLIK direct din aplicație (fila PRO) – licența vine singură după plată\n• Zdjęcia are din nou versiune PRO: 5 PLN / lună sau 39 PLN / an. Până la 20 de fotografii odată – gratuit",
         "de": "• Lizenz per Überweisung oder BLIK direkt im Programm bestellen (Reiter PRO) – die Lizenz kommt nach Zahlung von selbst\n• Zdjęcia hat wieder eine PRO-Version: 5 PLN / Monat oder 39 PLN / Jahr. Bis zu 20 Fotos auf einmal – kostenlos"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zdjecia/shot-20261123085039-1.jpg"
+      ],
       "Date": "2026-11-23",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/zdjecia-v1.0.14/Zdjecia.zip",
       "FileName": "Zdjecia.zip",
@@ -923,9 +926,6 @@
       "Size": 624724,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/zdjecia/shot-20261123085039-1.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -967,6 +967,10 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ciecie/shot-20261122204624-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ciecie/shot-20261122204626-2.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/ciecie-v1.0.10/Ciecie.zip",
       "FileName": "Ciecie.zip",
@@ -974,10 +978,6 @@
       "Size": 645118,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ciecie/shot-20261122204624-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/ciecie/shot-20261122204626-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -1019,6 +1019,11 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204633-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204634-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204636-3.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/druk3d-v1.0.10/Druk3D.zip",
       "FileName": "Druk3D.zip",
@@ -1026,11 +1031,6 @@
       "Size": 1195482,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204633-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204634-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204636-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -1072,6 +1072,10 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/elektronik/shot-20261122204651-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/elektronik/shot-20261122204653-2.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/elektronik-v1.0.10/Elektronik.zip",
       "FileName": "Elektronik.zip",
@@ -1079,10 +1083,6 @@
       "Size": 589601,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/elektronik/shot-20261122204651-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/elektronik/shot-20261122204653-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -1124,6 +1124,10 @@
         "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
         "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/skaner/shot-20261122204839-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/skaner/shot-20261122204841-2.jpg"
+      ],
       "Date": "2026-11-22",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/skaner-v1.0.10/Skaner.zip",
       "FileName": "Skaner.zip",
@@ -1131,10 +1135,6 @@
       "Size": 644440,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/skaner/shot-20261122204839-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/skaner/shot-20261122204841-2.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -1176,6 +1176,11 @@
         "ro": "• Selectarea textului în vizualizator: trage peste text și copiază cu Ctrl+C\n• Linkurile funcționează (cuprins, trimiteri pe scheme); ← revine\n• Ecran complet = pagină cu pagină\n• Editor PDF: rotița derulează și trece la pagina următoare",
         "de": "• Text im PDF-Viewer markieren und mit Strg+C kopieren\n• Links funktionieren (Inhaltsverzeichnis, Querverweise in Schaltplänen); ← zurück\n• Vollbild = Seite für Seite\n• PDF-Editor: Mausrad blättert zur nächsten Seite"
       },
+      "Shots": [
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091505-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091511-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091514-3.jpg"
+      ],
       "Date": "2026-12-08",
       "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-v1.1.24/Teczka.zip",
       "FileName": "Teczka.zip",
@@ -1183,11 +1188,6 @@
       "Size": 4999327,
       "Args": null,
       "UninstallName": null,
-      "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091505-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091511-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091514-3.jpg"
-      ],
       "Website": null,
       "Page": null,
       "BuyUrl": null,
@@ -1204,7 +1204,7 @@
       },
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.0.0",
+      "Version": "1.0.2",
       "Price": "10 zł / miesiąc",
       "Color": "#3B9CFF",
       "Featured": true,
@@ -1224,21 +1224,21 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "Pierwsza wersja.",
-        "en": "First version.",
-        "ro": "Prima versiune.",
-        "de": "Erste Version."
+        "pl": "• Poprawione otwieranie plików z dysku („Failed to fetch”)\n• Licencja i ID komputera widoczne od razu na ekranie startowym i w pasku\n• Projekty – grupowanie modeli",
+        "en": "• Fixed opening files (\"Failed to fetch\")\n• Licence and computer ID visible on the start screen\n• Projects",
+        "ro": "• Deschiderea fișierelor reparată\n• Proiecte",
+        "de": "• Öffnen von Dateien behoben\n• Projekte"
       },
-      "Date": "2026-12-08",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.0/StepViewer.zip",
-      "FileName": "StepViewer.zip",
-      "Sha256": "b815e15201a1ee80d9bf89da7f7ae36a19121024a645be5703cecbc3a4a514bd",
-      "Size": 4046027,
-      "Args": null,
-      "UninstallName": null,
       "Shots": [
         
       ],
+      "Date": "2026-12-08",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.0.2/StepViewer.zip",
+      "FileName": "StepViewer.zip",
+      "Sha256": "dbeeaa5c908d517daff40d830cbbcbf1e0377043c03e49b845b9040a6d14726a",
+      "Size": 4047910,
+      "Args": null,
+      "UninstallName": null,
       "Website": null,
       "Page": null,
       "BuyUrl": null,
