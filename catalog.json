@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-08T13:54:59Z",
+  "Updated": "2026-12-09T06:57:32Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.3.0",
-      "Date": "2026-12-08",
+      "Version": "1.4.0",
+      "Date": "2026-12-09",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.3.0/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.0/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "95a90c12329aef79b13544b5cfca75617273d34924cfcc496240229737b7fa48",
-      "Size": 39488997,
+      "Sha256": "0a127d112cac1c532a812b4b15b8cb9426e971b0029124c2a4a1a01873b06d53",
+      "Size": 39498191,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,10 +1238,10 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Nowe menu 🧰 Narzędzia:\n• Lista materiałów (BOM) do Excela (CSV) i PDF\n• Porównanie dwóch wersji modelu – dodane, usunięte, przesunięte, zmienione części w kolorach + raport\n• Kolizje części (dokładne, na trójkątach) z tolerancją\n• Masa i środek ciężkości z materiałami (stal, aluminium, tworzywa…)\n• Blacha: rozwinięcie z gięć (współczynnik K) i DXF konturu do lasera\n• Notatki-pinezki ze zdjęciem, zapisane pomiary i raport PDF\n• Zapisane widoki (kamera, ukryte części, przekrój)\n• Animacja montażu/demontażu i nagranie filmu\n• Udostępnianie modelu jako jeden plik HTML (otwiera się w każdej przeglądarce)\n• Szukanie modeli i części na dysku (indeks folderów)\n• Karta serwisowa części: kod, producent, dokumentacja, zamówienie e-mailem",
-        "en": "• New Tools menu: BOM (CSV/PDF), version compare, clash detection, mass \u0026 centre of gravity, sheet unfold + DXF, notes \u0026 PDF report, saved views, assembly animation + video, share as HTML, disk search, service card",
-        "ro": "• Meniu Instrumente nou: BOM, comparare versiuni, coliziuni, masă, desfășurare tablă + DXF, note și raport PDF, vederi, animație, partajare HTML, căutare pe disc, fișă service",
-        "de": "• Neues Werkzeug-Menü: Stückliste, Versionsvergleich, Kollisionen, Masse und Schwerpunkt, Blechabwicklung + DXF, Notizen und PDF-Bericht, Ansichten, Montageanimation, HTML-Freigabe, Festplattensuche, Servicekarte"
+        "pl": "• Własny silnik STEPVIEWER (64-bit, osobny proces): duże złożenia 400 MB–1 GB są liczone poza oknem i zapisywane jako gotowe dane dla karty graficznej – okno tylko je wczytuje, bez zacinania i braku pamięci\n• Drugie otwarcie tego samego pliku – w kilka sekund z dysku\n• Awaria przy liczeniu modelu nie zamyka okna programu\n• Silnik instaluje się razem z programem",
+        "en": "• Own STEPVIEWER engine (64-bit, separate process): large assemblies are precomputed into GPU-ready data – fast, no out-of-memory",
+        "ro": "• Motor propriu STEPVIEWER (64-bit): ansambluri mari pregătite în afara ferestrei – rapid, fără lipsă de memorie",
+        "de": "• Eigene STEPVIEWER-Engine (64-bit): große Baugruppen werden außerhalb des Fensters vorberechnet – schnell, ohne Speichermangel"
       }
     }
   ],
