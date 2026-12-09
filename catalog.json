@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-09T06:57:32Z",
+  "Updated": "2026-12-09T07:44:09Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.4.0",
+      "Version": "1.4.1",
       "Date": "2026-12-09",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.0/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.1/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "0a127d112cac1c532a812b4b15b8cb9426e971b0029124c2a4a1a01873b06d53",
-      "Size": 39498191,
+      "Sha256": "1d5bbbc933ff252151eccbdfdc2ee9c30c2cc3f8cd02c5364f4908980af94406",
+      "Size": 39499076,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,10 +1238,10 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Własny silnik STEPVIEWER (64-bit, osobny proces): duże złożenia 400 MB–1 GB są liczone poza oknem i zapisywane jako gotowe dane dla karty graficznej – okno tylko je wczytuje, bez zacinania i braku pamięci\n• Drugie otwarcie tego samego pliku – w kilka sekund z dysku\n• Awaria przy liczeniu modelu nie zamyka okna programu\n• Silnik instaluje się razem z programem",
-        "en": "• Own STEPVIEWER engine (64-bit, separate process): large assemblies are precomputed into GPU-ready data – fast, no out-of-memory",
-        "ro": "• Motor propriu STEPVIEWER (64-bit): ansambluri mari pregătite în afara ferestrei – rapid, fără lipsă de memorie",
-        "de": "• Eigene STEPVIEWER-Engine (64-bit): große Baugruppen werden außerhalb des Fensters vorberechnet – schnell, ohne Speichermangel"
+        "pl": "• Dokładniejsza siatka z silnika: śruby, podkładki i otwory są okrągłe (ustawienia → Dokładność siatki: normalna / dokładna / bardzo dokładna)\n• Wierniejsze kolory w dużych modelach\n• Wczytywanie nie staje, gdy okno programu jest zminimalizowane",
+        "en": "• Finer mesh (round screws and washers), more faithful colours in large models, loading continues when minimised",
+        "ro": "• Rețea mai fină (șuruburi rotunde), culori mai fidele, încărcarea continuă când fereastra e minimizată",
+        "de": "• Feineres Netz (runde Schrauben), genauere Farben, Laden läuft auch minimiert weiter"
       }
     }
   ],
