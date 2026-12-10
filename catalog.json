@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-10T19:07:41Z",
+  "Updated": "2026-12-10T19:29:04Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -988,21 +988,21 @@
       "Name": "Druk 3D",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.0.11",
+      "Version": "1.0.12",
       "Date": "2026-12-10",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/druk3d-v1.0.11/Druk3D.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/druk3d-v1.0.12/Druk3D.zip",
       "FileName": "Druk3D.zip",
-      "Sha256": "6427054a41aa2888e79d0d05ebb44970390e2c168c439fb4f1b82b2221ce8b20",
-      "Size": 1205370,
+      "Sha256": "6a823993e4a77000d6ac144f9eff4cfc9732eff31f114acf6d987a8fe3ba81fb",
+      "Size": 1222912,
       "Args": null,
       "Launch": "Druk3D.exe",
       "UninstallName": null,
       "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/icon.png?v=639308076331679939",
       "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190731-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190734-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190736-3.jpg"
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210192853-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210192856-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210192858-3.jpg"
       ],
       "Price": "",
       "Website": null,
@@ -1030,10 +1030,10 @@
         "de": "Bibliothek und Kosten.\n\nAußerdem dabei: unbegrenzt, PDF, CSV."
       },
       "Changelog": {
-        "pl": "• Skalowanie modeli: zaznacz pliki i kliknij „Skaluj…” – ze skali na skalę (np. 1:8 → 1:15), według zmierzonego wymiaru albo w procentach\n• Każdy plik zapisuje się jako nowy obok oryginału z dopiskiem skali (np. półka_skala-1-15.stl) – gotowy do slicera\n• Obsługa STL, OBJ i 3MF (projekty PrusaSlicer, Bambu Studio, Orca)",
-        "en": "• Batch scaling: select files and click “Scale…” – scale to scale (e.g. 1:8 → 1:15), by measured dimension or percent; new files are saved next to the originals (STL, OBJ, 3MF)",
-        "ro": "• Scalare în lot: din scară în scară, după dimensiune sau procent; fișiere noi lângă originale (STL, OBJ, 3MF)",
-        "de": "• Stapel-Skalierung: Maßstab zu Maßstab, nach Maß oder Prozent; neue Dateien neben den Originalen (STL, OBJ, 3MF)"
+        "pl": "• Edytor brył: otwórz model i wstaw walec, tuleję, prostopadłościan, kulę, stożek, sześciokąt (nakrętkę), klin albo torus o podanych wymiarach – jako dodatek albo wycięcie. Kliknij na modelu, a bryła stanie w tym miejscu prostopadle do ściany\n• Zapis do 3MF dla PrusaSlicer/OrcaSlicer z gotowymi wycięciami, do STL albo każda bryła osobno\n• Skalowanie modeli: zaznacz pliki i kliknij „Skaluj…” – ze skali na skalę (np. 1:8 → 1:15), według zmierzonego wymiaru albo w procentach; nowe pliki obok oryginałów (STL, OBJ, 3MF)",
+        "en": "• Shape editor: insert cylinders, tubes, boxes, spheres, cones, hex nuts, wedges and tori with exact dimensions as additions or cuts; save 3MF for PrusaSlicer/OrcaSlicer\n• Batch scaling (scale to scale, by dimension or percent)",
+        "ro": "• Editor de forme: cilindri, tuburi, cutii etc. cu dimensiuni exacte, adăugare sau decupare; 3MF pentru slicer\n• Scalare în lot",
+        "de": "• Formen-Editor: Zylinder, Rohre, Quader usw. mit genauen Maßen, hinzufügen oder ausschneiden; 3MF für den Slicer\n• Stapel-Skalierung"
       }
     },
     {
