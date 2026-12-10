@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-09T07:44:09Z",
+  "Updated": "2026-12-10T09:35:26Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.4.1",
-      "Date": "2026-12-09",
+      "Version": "1.4.2",
+      "Date": "2026-12-10",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.1/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.2/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "1d5bbbc933ff252151eccbdfdc2ee9c30c2cc3f8cd02c5364f4908980af94406",
-      "Size": 39499076,
+      "Sha256": "72cf4a6f41d9ec58fdbaf4137d125379da062f5a97bf5264af84838d366be0b4",
+      "Size": 39499545,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,10 +1238,10 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Dokładniejsza siatka z silnika: śruby, podkładki i otwory są okrągłe (ustawienia → Dokładność siatki: normalna / dokładna / bardzo dokładna)\n• Wierniejsze kolory w dużych modelach\n• Wczytywanie nie staje, gdy okno programu jest zminimalizowane",
-        "en": "• Finer mesh (round screws and washers), more faithful colours in large models, loading continues when minimised",
-        "ro": "• Rețea mai fină (șuruburi rotunde), culori mai fidele, încărcarea continuă când fereastra e minimizată",
-        "de": "• Feineres Netz (runde Schrauben), genauere Farben, Laden läuft auch minimiert weiter"
+        "pl": "• Kopiowanie nazwy elementu z drzewka: prawy klik na pozycji → „Kopiuj nazwę” albo „Kopiuj ścieżkę w złożeniu”\n• Ctrl+C kopiuje nazwy zaznaczonych pozycji drzewka (kilka naraz – każda w osobnej linii)",
+        "en": "• Copy part names from the tree: right-click → Copy name / Copy assembly path, or Ctrl+C",
+        "ro": "• Copierea numelor din arbore: clic dreapta → Copiază numele, sau Ctrl+C",
+        "de": "• Teilenamen aus dem Baum kopieren: Rechtsklick → Namen kopieren, oder Strg+C"
       }
     }
   ],
