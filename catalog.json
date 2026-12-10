@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-10T10:01:50Z",
+  "Updated": "2026-12-10T13:39:13Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.4.2",
+      "Version": "1.4.4",
       "Date": "2026-12-10",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.2/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.4/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "72cf4a6f41d9ec58fdbaf4137d125379da062f5a97bf5264af84838d366be0b4",
-      "Size": 39499545,
+      "Sha256": "fe79195a4a98c222720466fb64e776be12626d86a61e448f9241a30f62e73d0d",
+      "Size": 39501956,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,10 +1238,10 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Kopiowanie nazwy elementu z drzewka: prawy klik na pozycji → „Kopiuj nazwę” albo „Kopiuj ścieżkę w złożeniu”\n• Ctrl+C kopiuje nazwy zaznaczonych pozycji drzewka (kilka naraz – każda w osobnej linii)",
-        "en": "• Copy part names from the tree: right-click → Copy name / Copy assembly path, or Ctrl+C",
-        "ro": "• Copierea numelor din arbore: clic dreapta → Copiază numele, sau Ctrl+C",
-        "de": "• Teilenamen aus dem Baum kopieren: Rechtsklick → Namen kopieren, oder Strg+C"
+        "pl": "• Przekrój w dowolnej płaszczyźnie: „Wskaż płaszczyznę na modelu” i klik w ścianę – przekrój staje równolegle do niej, a suwakiem przesuwasz go w głąb; jest też „Równolegle do ekranu”\n• Masa i środek ciężkości całej maszyny jednym kliknięciem, z listą najcięższych podzespołów i przyciskiem „Kopiuj wynik”\n• Kopiowanie nazwy z drzewka: prawy klik → „Kopiuj nazwę” / „Kopiuj ścieżkę w złożeniu”, albo Ctrl+C",
+        "en": "• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
+        "ro": "• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
+        "de": "• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
       }
     }
   ],
