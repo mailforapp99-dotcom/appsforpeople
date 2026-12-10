@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-10T13:39:13Z",
+  "Updated": "2026-12-10T19:07:41Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -988,21 +988,21 @@
       "Name": "Druk 3D",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.0.10",
-      "Date": "2026-11-22",
+      "Version": "1.0.11",
+      "Date": "2026-12-10",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/druk3d-v1.0.10/Druk3D.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/druk3d-v1.0.11/Druk3D.zip",
       "FileName": "Druk3D.zip",
-      "Sha256": "a04e2c46119019d32b1c3dd265524c06bfa00cc7fd882e84dd88cde4c2995ee2",
-      "Size": 1195482,
+      "Sha256": "6427054a41aa2888e79d0d05ebb44970390e2c168c439fb4f1b82b2221ce8b20",
+      "Size": 1205370,
       "Args": null,
       "Launch": "Druk3D.exe",
       "UninstallName": null,
       "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/icon.png?v=639308076331679939",
       "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204633-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204634-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261122204636-3.jpg"
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190731-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190734-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/druk3d/shot-20261210190736-3.jpg"
       ],
       "Price": "",
       "Website": null,
@@ -1030,10 +1030,10 @@
         "de": "Bibliothek und Kosten.\n\nAußerdem dabei: unbegrenzt, PDF, CSV."
       },
       "Changelog": {
-        "pl": "• Program jest teraz całkowicie darmowy – wszystkie funkcje bez licencji i bez limitów",
-        "en": "• The app is now completely free – every feature, no licence and no limits",
-        "ro": "• Aplicația este acum complet gratuită – toate funcțiile, fără licență și fără limite",
-        "de": "• Das Programm ist jetzt komplett kostenlos – alle Funktionen, ohne Lizenz und ohne Limits"
+        "pl": "• Skalowanie modeli: zaznacz pliki i kliknij „Skaluj…” – ze skali na skalę (np. 1:8 → 1:15), według zmierzonego wymiaru albo w procentach\n• Każdy plik zapisuje się jako nowy obok oryginału z dopiskiem skali (np. półka_skala-1-15.stl) – gotowy do slicera\n• Obsługa STL, OBJ i 3MF (projekty PrusaSlicer, Bambu Studio, Orca)",
+        "en": "• Batch scaling: select files and click “Scale…” – scale to scale (e.g. 1:8 → 1:15), by measured dimension or percent; new files are saved next to the originals (STL, OBJ, 3MF)",
+        "ro": "• Scalare în lot: din scară în scară, după dimensiune sau procent; fișiere noi lângă originale (STL, OBJ, 3MF)",
+        "de": "• Stapel-Skalierung: Maßstab zu Maßstab, nach Maß oder Prozent; neue Dateien neben den Originalen (STL, OBJ, 3MF)"
       }
     },
     {
