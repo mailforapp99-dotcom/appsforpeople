@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-10T09:35:26Z",
+  "Updated": "2026-12-10T10:01:40Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1145,21 +1145,21 @@
       "Name": "Teczka",
       "Publisher": "AppsForPeople",
       "Category": "Biuro",
-      "Version": "1.1.24",
-      "Date": "2026-12-08",
+      "Version": "1.1.25",
+      "Date": "2026-12-10",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-v1.1.24/Teczka.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/teczka-v1.1.25/Teczka.zip",
       "FileName": "Teczka.zip",
-      "Sha256": "43f376a18c15ffc17bc5d6be397c86059dc82bdee7b0dcabf2e2dd986b08402d",
-      "Size": 4999327,
+      "Sha256": "270a8f7916fc3e2108c1d4204f142e1829ff8b1b98904e70e9979b22c49822d7",
+      "Size": 5001064,
       "Args": null,
       "Launch": "Teczka.exe",
       "UninstallName": null,
       "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/icon.png?v=639309803302464762",
       "Shots": [
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091505-1.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091511-2.jpg",
-        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261208091514-3.jpg"
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261210100128-1.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261210100131-2.jpg",
+        "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/teczka/shot-20261210100133-3.jpg"
       ],
       "Price": "13 zł / mies.",
       "Website": null,
@@ -1187,10 +1187,10 @@
         "de": "Verträge, Rechnungen und Scans mit Ausweis- oder Bankdaten gehören nicht auf beliebige „Online-PDF“-Seiten. Teczka erledigt alles auf Ihrem eigenen Computer. Klicken Sie auf Text, um ihn zu korrigieren, ergänzen Sie fehlende Angaben, decken Sie ab, was andere nicht sehen sollen, markieren Sie wichtige Stellen und unterschreiben Sie mit Maus oder Finger. Machen Sie aus Fotos und Scans ein PDF, fügen Sie mehrere Dateien zusammen, extrahieren, drehen oder löschen Sie Seiten und machen Sie aus einfachem Text ein sauberes A4-Dokument. Das Original wird nie überschrieben: Das Ergebnis wird immer als neue Datei gespeichert.\n\nLesen und Drucken von PDFs ist kostenlos – Teczka kann Ihr PDF-Programm sein. Die Lizenz schaltet alles frei, was Dateien ändert oder erstellt: Speichern aus dem Editor, Text und Fotos → PDF, Zusammenfügen, Seiten, Verkleinern, Passwort, Wasserzeichen, Seitenzahlen und Word-, Excel- und PowerPoint-Konvertierung."
       },
       "Changelog": {
-        "pl": "• Zaznaczanie tekstu w podglądzie PDF: przeciągnij myszą po tekście i skopiuj Ctrl+C (dwuklik zaznacza słowo, Ctrl+A – całą stronę)\n• Odnośniki działają: kliknięcie w spis treści, odsyłacz na schemacie albo numer strony przenosi we wskazane miejsce, przycisk ← (Alt+←) wraca; adresy www otwierają się po potwierdzeniu\n• Pełny ekran = strona po stronie: widać całą stronę, a jeden ruch kółka przenosi na następną (przełącznik obok „Do szerokości”)\n• Edytor PDF: kółko myszy przewija kartkę i przechodzi do następnej strony",
-        "en": "• Select text in the PDF viewer: drag over text and copy with Ctrl+C (double-click selects a word, Ctrl+A the whole page)\n• Links work: clicking a table of contents entry, a cross-reference on a schematic or a page number takes you there; ← (Alt+←) goes back; web addresses open after confirmation\n• Full screen = page by page: the whole page is visible and one wheel step turns to the next page\n• PDF editor: the mouse wheel scrolls the page and moves on to the next one",
-        "ro": "• Selectarea textului în vizualizator: trage peste text și copiază cu Ctrl+C\n• Linkurile funcționează (cuprins, trimiteri pe scheme); ← revine\n• Ecran complet = pagină cu pagină\n• Editor PDF: rotița derulează și trece la pagina următoare",
-        "de": "• Text im PDF-Viewer markieren und mit Strg+C kopieren\n• Links funktionieren (Inhaltsverzeichnis, Querverweise in Schaltplänen); ← zurück\n• Vollbild = Seite für Seite\n• PDF-Editor: Mausrad blättert zur nächsten Seite"
+        "pl": "• Szybsze przewijanie PDF: kółko przewija o 1/3 ekranu, a szybkie kręcenie przyspiesza nawet 6 razy; Shift+kółko – cały ekran naraz\n• Przy szybkim przewijaniu strony pokazują się od razu z numerem, a treść dorysowuje się po zatrzymaniu – nic nie przycina\n• Skok do strony: kliknij numer strony albo Ctrl+G i wpisz numer\n• Edycja PDF: wszystkie strony jedna pod drugą – przewijasz cały dokument kółkiem i powiększasz (Ctrl+kółko, lupa), bez przełączania stron",
+        "en": "• Faster PDF scrolling (accelerated wheel, Shift+wheel = full screen), go to page (Ctrl+G)\n• PDF editing: all pages in one scrollable, zoomable view",
+        "ro": "• Derulare PDF mai rapidă, salt la pagină (Ctrl+G)\n• Editare PDF: toate paginile într-o singură vizualizare derulabilă",
+        "de": "• Schnelleres Blättern im PDF, Sprung zu Seite (Strg+G)\n• PDF-Bearbeitung: alle Seiten untereinander, scroll- und zoombar"
       }
     },
     {
