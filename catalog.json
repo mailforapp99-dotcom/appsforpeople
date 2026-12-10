@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-10T19:29:04Z",
+  "Updated": "2026-12-10T20:11:18Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1217,7 +1217,7 @@
       "Page": null,
       "BuyUrl": null,
       "Color": "#3B9CFF",
-      "Featured": true,
+      "Featured": false,
       "Hidden": false,
       "Names": {
         "pl": "STEPVIEWER",
@@ -1242,6 +1242,57 @@
         "en": "• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
         "ro": "• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
         "de": "• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
+      }
+    },
+    {
+      "Id": "3dprojects",
+      "Name": "3DPROJECTS",
+      "Publisher": "AppsForPeople",
+      "Category": "Narzędzia",
+      "Version": "1.0.0",
+      "Date": "2026-12-10",
+      "Type": "zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.0.0/3DProjects.zip",
+      "FileName": "3DProjects.zip",
+      "Sha256": "be9f5cf16a9529d15c855c632c1a7b1579d994e6800d29adc578341f6f48010d",
+      "Size": 39495318,
+      "Args": null,
+      "Launch": "3DProjects.exe",
+      "UninstallName": null,
+      "Icon": "https://raw.githubusercontent.com/mailforapp99-dotcom/appsforpeople/main/media/3dprojects/icon.png?v=639325302726282256",
+      "Shots": [
+        
+      ],
+      "Price": "",
+      "Website": null,
+      "Page": null,
+      "BuyUrl": null,
+      "Color": "#2F6FB7",
+      "Featured": true,
+      "Hidden": false,
+      "Names": {
+        "pl": "3DPROJECTS",
+        "en": "3DPROJECTS",
+        "ro": "3DPROJECTS",
+        "de": "3DPROJECTS"
+      },
+      "Tagline": {
+        "pl": "Dopasuj model do druku myszką, jak w slicerze: przesuwaj po stole, obracaj, skaluj wiele plików naraz (np. 1:8 → 1:15), dodawaj i wycinaj bryły.",
+        "en": "Adjust 3D models for printing with the mouse, slicer-style: move, rotate, scale many files at once, add and cut shapes.",
+        "ro": "Ajustați modelele 3D pentru imprimare cu mouse-ul: mutare, rotire, scalare, adăugare și decupare de corpuri.",
+        "de": "3D-Modelle für den Druck mit der Maus anpassen: verschieben, drehen, mehrere Dateien skalieren, Körper hinzufügen und ausschneiden."
+      },
+      "Description": {
+        "pl": "Edytor modeli do druku 3D w stylu OrcaSlicera – bez internetu, modele nie opuszczają komputera. Otwierasz STL, OBJ, 3MF albo STEP (także kilka plików naraz) i wszystko ląduje na stole drukarki.\n\nMyszką: lewy na modelu – zaznacz i przeciągnij po stole, lewy na pustym – obrót widoku, kółko – przybliżenie, prawy – menu. Uchwyty W / E / R: przesuń, obróć, skaluj. Ctrl+A i „Skala 1:8 → 1:15” przeskalowuje wszystkie modele naraz.\n\nPrawy klik na ścianie: „Dodaj część” albo „Dodaj część negatywną” – walec, prostopadłościan, tuleja, kula, stożek, sześciokąt, klin, torus, płyta z otworami – bryła staje w klikniętym miejscu, wymiary wpisujesz albo ciągniesz uchwytami. Do tego: połóż ścianą na stole, tnij płaszczyzną, lustro, ułóż na stole, rozdziel, scal, napraw siatkę, pomiar, objętość i masa.\n\nEksport: każdy model jako osobny STL obok oryginału z dopiskiem, jeden STL albo 3MF. Projekt zapisuje się w pliku .3dp.",
+        "en": "Slicer-style 3D print model editor, offline. Open STL, OBJ, 3MF or STEP, drag models on the bed, move / rotate / scale with gizmos, scale many files at once, add positive and negative parts, cut, mirror, arrange, export separate STL files.",
+        "ro": "Editor de modele pentru imprimare 3D, fără internet: mutare, rotire, scalare, piese pozitive și negative, tăiere, export STL.",
+        "de": "Modelleditor für den 3D-Druck, offline: verschieben, drehen, skalieren, positive und negative Teile, schneiden, STL-Export."
+      },
+      "Changelog": {
+        "pl": "• Pierwsza wersja: edycja myszką jak w slicerze, skala wielu plików naraz, części dodatnie i negatywne, cięcie, eksport osobnych STL",
+        "en": "• First version: slicer-style mouse editing, batch scale, positive and negative parts, cut, separate STL export",
+        "ro": "• Prima versiune",
+        "de": "• Erste Version"
       }
     }
   ],
