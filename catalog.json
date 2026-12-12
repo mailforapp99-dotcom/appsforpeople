@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-12T06:40:59Z",
+  "Updated": "2026-12-12T18:33:51Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1249,13 +1249,13 @@
       "Name": "3DPROJECTS",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.12.1",
+      "Version": "1.13.0",
       "Date": "2026-12-12",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.12.1/3DProjects.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.13.0/3DProjects.zip",
       "FileName": "3DProjects.zip",
-      "Sha256": "31ee216ce3c434b0c6986bcf7e625c7d4ebb8366563e53073810eb82599a21a9",
-      "Size": 39671031,
+      "Sha256": "14207dbecc2f4e3c162638e99469a687380384fd220a252344b959c801abfd65",
+      "Size": 39675051,
       "Args": null,
       "Launch": "3DProjects.exe",
       "UninstallName": null,
