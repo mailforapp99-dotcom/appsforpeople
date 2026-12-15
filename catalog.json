@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-14T22:39:43Z",
+  "Updated": "2026-12-15T06:44:54Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.4.4",
-      "Date": "2026-12-10",
+      "Version": "1.5.0",
+      "Date": "2026-12-15",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.4.4/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.5.0/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "fe79195a4a98c222720466fb64e776be12626d86a61e448f9241a30f62e73d0d",
-      "Size": 39501956,
+      "Sha256": "2e8238f65c4345948a10b9a5968a02dbe938a367bcec12dc4d2e6307ac74ab61",
+      "Size": 39511846,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1227,21 +1227,21 @@
       },
       "Tagline": {
         "pl": "Szybki podgląd STEP, IGES, Inventor (IPT, IAM), STL i innych bez internetu – także wielkie złożenia linii i hal. Dwuklik na pliku i model jest.",
-        "en": "Fast offline STEP / IGES viewer – like an online CAD viewer, but on your PC. Double-click a file and the model is there.",
+        "en": "Fast offline STEP / IGES viewer. Double-click a file and the model is there.",
         "ro": "Vizualizator STEP / IGES rapid, fără internet.",
         "de": "Schneller STEP-/IGES-Betrachter ohne Internet."
       },
       "Description": {
-        "pl": "Otwiera pliki STEP (.stp, .step), IGES i BREP bez internetu – model nie opuszcza komputera. Startuje z Windows i czeka przy zegarze, więc dwuklik na pliku z pulpitu otwiera model od razu, a ten sam plik (ta sama nazwa, rozmiar i data) wczytuje się z pamięci w ułamku sekundy przez 30 dni. Duże złożenia (linie, hale) najpierw pokazują szybki podgląd, a dokładny model liczy się równolegle na drugim rdzeniu; program korzysta z wydajnej karty graficznej.\n\nSterowanie jak w Autodesk Viewer: lewy – obrót, prawy/środkowy – przesuwanie, kółko – przybliżanie do kursora, dwuklik – punkt obrotu, kostka widoków w rogu. Drzewo złożenia (topologia maszyny) z wyszukiwaniem, ukrywaniem i pokazywaniem tylko wybranej części.\n\nW licencji (10 zł / mies., 89 zł / rok, 7 dni za darmo): pomiary – odległość z przyciąganiem do narożników, średnica z 3 punktów, kąt, mierzenie tylko zaznaczonej części; przekrój X/Y/Z, rozsunięcie złożenia, zapis obrazu PNG.\n\nNarzędzia (licencja): BOM do Excela i PDF, porównanie wersji, kolizje, masa i środek ciężkości, rozwinięcie blachy i DXF, notatki ze zdjęciami i raport PDF, zapisane widoki, animacja montażu z filmem, udostępnienie modelu jako plik HTML, szukanie modeli na dysku, karta serwisowa części.",
-        "en": "Opens STEP, IGES and BREP files offline – the model never leaves your PC. Starts with Windows, double-click opens instantly, the same file reloads from memory for 30 days. Large assemblies show a fast preview first while the precise model is computed in parallel.\n\nAutodesk-Viewer-style controls, view cube, assembly tree with search, hide and isolate.\n\nLicence: measuring (distance with snapping, 3-point diameter, angle, selected part only), section, exploded view, PNG export.",
+        "pl": "Otwiera pliki STEP (.stp, .step), IGES i BREP bez internetu – model nie opuszcza komputera. Startuje z Windows i czeka przy zegarze, więc dwuklik na pliku z pulpitu otwiera model od razu, a ten sam plik (ta sama nazwa, rozmiar i data) wczytuje się z pamięci w ułamku sekundy przez 30 dni. Duże złożenia (linie, hale) najpierw pokazują szybki podgląd, a dokładny model liczy się równolegle na drugim rdzeniu; program korzysta z wydajnej karty graficznej.\n\nSterowanie: lewy – obrót, prawy/środkowy – przesuwanie, kółko – przybliżanie do kursora, dwuklik – punkt obrotu, kostka widoków w rogu. Drzewo złożenia (topologia maszyny) z wyszukiwaniem, ukrywaniem i pokazywaniem tylko wybranej części.\n\nW licencji (10 zł / mies., 89 zł / rok, 7 dni za darmo): pomiary – odległość z przyciąganiem do narożników, średnica z 3 punktów, kąt, mierzenie tylko zaznaczonej części; przekrój X/Y/Z, rozsunięcie złożenia, zapis obrazu PNG.\n\nNarzędzia (licencja): BOM do Excela i PDF, porównanie wersji, kolizje, masa i środek ciężkości, rozwinięcie blachy i DXF, notatki ze zdjęciami i raport PDF, zapisane widoki, animacja montażu z filmem, udostępnienie modelu jako plik HTML, szukanie modeli na dysku, karta serwisowa części.\n\nAutodesk i Inventor są znakami towarowymi Autodesk, Inc. STEPVIEWER nie jest z nim powiązany.",
+        "en": "Opens STEP, IGES and BREP files offline – the model never leaves your PC. Starts with Windows, double-click opens instantly, the same file reloads from memory for 30 days. Large assemblies show a fast preview first while the precise model is computed in parallel.\n\nMouse controls, view cube, assembly tree with search, hide and isolate.\n\nLicence: measuring (distance with snapping, 3-point diameter, angle, selected part only), section, exploded view, PNG export.\n\nAutodesk and Inventor are trademarks of Autodesk, Inc. STEPVIEWER is not affiliated with Autodesk.",
         "ro": "Deschide STEP, IGES și BREP fără internet. Măsurători, secțiune, arbore asamblare.",
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "• Przekrój w dowolnej płaszczyźnie: „Wskaż płaszczyznę na modelu” i klik w ścianę – przekrój staje równolegle do niej, a suwakiem przesuwasz go w głąb; jest też „Równolegle do ekranu”\n• Masa i środek ciężkości całej maszyny jednym kliknięciem, z listą najcięższych podzespołów i przyciskiem „Kopiuj wynik”\n• Kopiowanie nazwy z drzewka: prawy klik → „Kopiuj nazwę” / „Kopiuj ścieżkę w złożeniu”, albo Ctrl+C",
-        "en": "• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
-        "ro": "• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
-        "de": "• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
+        "pl": "1.5.0: Modele od konstruktora (Host) – logowanie mailem firmowym (np. @nixal.pl) albo kodem, projekty › maszyny › pliki, znaczek „nowa wersja”, Zaktualizuj, Pobierz plik. Instrukcja montażu krok po kroku z pliku STEP: kolejność, „mocuj do”, śruby i spawy (pomarańczowe na modelu).\n• Przekrój w dowolnej płaszczyźnie: „Wskaż płaszczyznę na modelu” i klik w ścianę – przekrój staje równolegle do niej, a suwakiem przesuwasz go w głąb; jest też „Równolegle do ekranu”\n• Masa i środek ciężkości całej maszyny jednym kliknięciem, z listą najcięższych podzespołów i przyciskiem „Kopiuj wynik”\n• Kopiowanie nazwy z drzewka: prawy klik → „Kopiuj nazwę” / „Kopiuj ścieżkę w złożeniu”, albo Ctrl+C",
+        "en": "1.5.0: Models from the designer (Host) – sign in with a company e-mail (e.g. @nixal.pl) or a code, projects › machines › files, “new version” badge, Update, Download. Step-by-step assembly guide from a STEP file: order, “attach to”, bolts and welds (orange on the model).\n• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
+        "ro": "1.5.0: Modele de la proiectant (Host) – autentificare cu e-mailul firmei (ex. @nixal.pl) sau cu cod, proiecte › mașini › fișiere, insignă „versiune nouă”, Actualizează, Descarcă. Instrucțiuni de montaj pas cu pas din fișier STEP: ordine, „fixează de”, șuruburi și suduri.\n• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
+        "de": "1.5.0: Modelle vom Konstrukteur (Host) – Anmeldung mit Firmen-E-Mail (z. B. @nixal.pl) oder Code, Projekte › Maschinen › Dateien, „Neue Version“-Hinweis, Aktualisieren, Herunterladen. Schritt-für-Schritt-Montageanleitung aus STEP: Reihenfolge, „befestigen an“, Schrauben und Schweißnähte.\n• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
       }
     },
     {
