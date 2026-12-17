@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-16T22:39:35Z",
+  "Updated": "2026-12-17T06:56:28Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1198,13 +1198,13 @@
       "Name": "STEPVIEWER",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.5.0",
-      "Date": "2026-12-15",
+      "Version": "1.6.0",
+      "Date": "2026-12-17",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.5.0/StepViewer.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/stepviewer-v1.6.0/StepViewer.zip",
       "FileName": "StepViewer.zip",
-      "Sha256": "2e8238f65c4345948a10b9a5968a02dbe938a367bcec12dc4d2e6307ac74ab61",
-      "Size": 39511846,
+      "Sha256": "ad1c1ad6fb248b89d0cce6c4f384aa5ee64c0258bab191a7c4afa6298bfd583a",
+      "Size": 39519537,
       "Args": null,
       "Launch": "StepViewer.exe",
       "UninstallName": null,
@@ -1238,10 +1238,10 @@
         "de": "Öffnet STEP, IGES und BREP ohne Internet. Messen, Schnitt, Baugruppenbaum."
       },
       "Changelog": {
-        "pl": "1.5.0: Modele od konstruktora (Host) – logowanie mailem firmowym (np. @nixal.pl) albo kodem, projekty › maszyny › pliki, znaczek „nowa wersja”, Zaktualizuj, Pobierz plik. Instrukcja montażu krok po kroku z pliku STEP: kolejność, „mocuj do”, śruby i spawy (pomarańczowe na modelu).\n• Przekrój w dowolnej płaszczyźnie: „Wskaż płaszczyznę na modelu” i klik w ścianę – przekrój staje równolegle do niej, a suwakiem przesuwasz go w głąb; jest też „Równolegle do ekranu”\n• Masa i środek ciężkości całej maszyny jednym kliknięciem, z listą najcięższych podzespołów i przyciskiem „Kopiuj wynik”\n• Kopiowanie nazwy z drzewka: prawy klik → „Kopiuj nazwę” / „Kopiuj ścieżkę w złożeniu”, albo Ctrl+C",
-        "en": "1.5.0: Models from the designer (Host) – sign in with a company e-mail (e.g. @nixal.pl) or a code, projects › machines › files, “new version” badge, Update, Download. Step-by-step assembly guide from a STEP file: order, “attach to”, bolts and welds (orange on the model).\n• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
-        "ro": "1.5.0: Modele de la proiectant (Host) – autentificare cu e-mailul firmei (ex. @nixal.pl) sau cu cod, proiecte › mașini › fișiere, insignă „versiune nouă”, Actualizează, Descarcă. Instrucțiuni de montaj pas cu pas din fișier STEP: ordine, „fixează de”, șuruburi și suduri.\n• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
-        "de": "1.5.0: Modelle vom Konstrukteur (Host) – Anmeldung mit Firmen-E-Mail (z. B. @nixal.pl) oder Code, Projekte › Maschinen › Dateien, „Neue Version“-Hinweis, Aktualisieren, Herunterladen. Schritt-für-Schritt-Montageanleitung aus STEP: Reihenfolge, „befestigen an“, Schrauben und Schweißnähte.\n• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
+        "pl": "1.6.0: Nowy silnik dużych złożeń – pliki ponad 2 GB, powtarzalne części (śruby, łożyska) zapisane raz, wielkie maszyny otwierają się szybciej i zajmują wielokrotnie mniej pamięci. Pełna instrukcja montażu jak w aplikacji na telefon: etap spawania (zespoły spawane, spoiny), montaż od posadzki, „Skręć z…”, lista śrub i klucze – także dla maszyn ponad 2500 części. Lista „Od konstruktora” przewija się i nie nachodzi na pole przeciągania. 1.5.0: Modele od konstruktora (Host) – logowanie mailem firmowym (np. @nixal.pl) albo kodem, projekty › maszyny › pliki, znaczek „nowa wersja”, Zaktualizuj, Pobierz plik. Instrukcja montażu krok po kroku z pliku STEP: kolejność, „mocuj do”, śruby i spawy (pomarańczowe na modelu).\n• Przekrój w dowolnej płaszczyźnie: „Wskaż płaszczyznę na modelu” i klik w ścianę – przekrój staje równolegle do niej, a suwakiem przesuwasz go w głąb; jest też „Równolegle do ekranu”\n• Masa i środek ciężkości całej maszyny jednym kliknięciem, z listą najcięższych podzespołów i przyciskiem „Kopiuj wynik”\n• Kopiowanie nazwy z drzewka: prawy klik → „Kopiuj nazwę” / „Kopiuj ścieżkę w złożeniu”, albo Ctrl+C",
+        "en": "1.6.0: New large-assembly engine, full assembly instructions (welding stage, bolts, wrenches). 1.5.0: Models from the designer (Host) – sign in with a company e-mail (e.g. @nixal.pl) or a code, projects › machines › files, “new version” badge, Update, Download. Step-by-step assembly guide from a STEP file: order, “attach to”, bolts and welds (orange on the model).\n• Section in any plane: pick a face on the model or use a screen-parallel plane\n• Mass and centre of gravity of the whole machine\n• Copy part names from the tree (right-click or Ctrl+C)",
+        "ro": "1.6.0: New large-assembly engine, full assembly instructions (welding stage, bolts, wrenches). 1.5.0: Modele de la proiectant (Host) – autentificare cu e-mailul firmei (ex. @nixal.pl) sau cu cod, proiecte › mașini › fișiere, insignă „versiune nouă”, Actualizează, Descarcă. Instrucțiuni de montaj pas cu pas din fișier STEP: ordine, „fixează de”, șuruburi și suduri.\n• Secțiune în orice plan: alegeți o față a modelului\n• Masa și centrul de greutate al întregii mașini\n• Copierea numelor din arbore",
+        "de": "1.6.0: New large-assembly engine, full assembly instructions (welding stage, bolts, wrenches). 1.5.0: Modelle vom Konstrukteur (Host) – Anmeldung mit Firmen-E-Mail (z. B. @nixal.pl) oder Code, Projekte › Maschinen › Dateien, „Neue Version“-Hinweis, Aktualisieren, Herunterladen. Schritt-für-Schritt-Montageanleitung aus STEP: Reihenfolge, „befestigen an“, Schrauben und Schweißnähte.\n• Schnitt in beliebiger Ebene: Fläche am Modell anklicken\n• Masse und Schwerpunkt der ganzen Maschine\n• Teilenamen aus dem Baum kopieren"
       }
     },
     {
