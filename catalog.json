@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-24T22:37:00Z",
+  "Updated": "2026-12-24T23:01:02Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1249,13 +1249,13 @@
       "Name": "3DPROJECTS",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.54.1",
-      "Date": "2026-12-24",
+      "Version": "1.54.2",
+      "Date": "2026-12-25",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.1/3DProjects.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.2/3DProjects.zip",
       "FileName": "3DProjects.zip",
-      "Sha256": "84121fb59828f2ef2b426042072a7addd04c9d2d3abab280080aef6608500202",
-      "Size": 40278323,
+      "Sha256": "25b64349988684065626623e6c5d2e39493da1ed0a3683f46cad4692a4df4f37",
+      "Size": 40278442,
       "Args": null,
       "Launch": "3DProjects.exe",
       "UninstallName": null,
@@ -1289,10 +1289,10 @@
         "de": "Modelleditor für den 3D-Druck, offline: verschieben, drehen, skalieren, positive und negative Teile, schneiden, STL-Export."
       },
       "Changelog": {
-        "pl": "1.54.1: Edycja części w kontekście przy obracaniu dużego złożenia: reszta modelu zostaje półprzezroczysta także w ruchu (wcześniej w czasie obracania wszystko robiło się pełne, a po zatrzymaniu znów przezroczyste – migało). Szybki podgląd na czas ruchu przebudowuje się po zmianie przezroczystości i po ukryciu części, a ocena „ciężkiego modelu” nie liczy się w trakcie obracania (nie gubi płynnego obracania). W 1.54.0: ukryte części nie łapią kliknięć, blok „Ukryte” nad drzewkiem, „Pokaż poprzednio ukryte” pod prawym przyciskiem.",
-        "en": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes.",
-        "ro": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes.",
-        "de": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes."
+        "pl": "1.54.2: Model przy obracaniu wygląda tak samo jak w spoczynku: krawędzie już nie znikają na czas ruchu, ostrość obrazu się nie zmienia, a szybki podgląd ruchu ma ten sam materiał (połysk, cieniowanie) co części. Edycja w kontekście: reszta zostaje półprzezroczysta także w trakcie obracania. W 1.54.0: ukryte części nie łapią kliknięć, blok „Ukryte” nad drzewkiem, „Pokaż poprzednio ukryte” pod prawym przyciskiem.",
+        "en": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting.",
+        "ro": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting.",
+        "de": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting."
       }
     }
   ],
