@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-24T22:18:49Z",
+  "Updated": "2026-12-24T22:37:00Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1249,13 +1249,13 @@
       "Name": "3DPROJECTS",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.54.0",
+      "Version": "1.54.1",
       "Date": "2026-12-24",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.0/3DProjects.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.1/3DProjects.zip",
       "FileName": "3DProjects.zip",
-      "Sha256": "b91e87644d5f017c32d935e555cc540d785b9e42525ac7faa05d445ca080db70",
-      "Size": 40278233,
+      "Sha256": "84121fb59828f2ef2b426042072a7addd04c9d2d3abab280080aef6608500202",
+      "Size": 40278323,
       "Args": null,
       "Launch": "3DProjects.exe",
       "UninstallName": null,
@@ -1289,10 +1289,10 @@
         "de": "Modelleditor für den 3D-Druck, offline: verschieben, drehen, skalieren, positive und negative Teile, schneiden, STL-Export."
       },
       "Changelog": {
-        "pl": "1.54.0: Ukryte części nie przeszkadzają już w klikaniu – klik trafia w to, co jest pod schowaną częścią (np. taśma pod osłoną). Nad drzewkiem modelu jest blok „Ukryte” z listą schowanych części (pomarańczowy, osobno – nie zasłania drzewka): klik na pozycję pokazuje ją z powrotem, są też przyciski „Cofnij ukrycie” i „Pokaż wszystkie”. Ukryte wiersze w drzewku są wyróżnione kolorem. Prawy przycisk: w kole poleceń przycisk „Pokaż poprzednio ukryte”, a w menu na pustym miejscu, w menu elementów i części drzewka – „Pokaż poprzednio ukryte” i „Pokaż wszystkie ukryte”. Ukrywanie okiem w drzewku i z menu podzespołu też trafia do historii ukryć. W 1.53.0: pasek widoków i komunikaty nie wchodzą na okna.",
-        "en": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027.",
-        "ro": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027.",
-        "de": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027."
+        "pl": "1.54.1: Edycja części w kontekście przy obracaniu dużego złożenia: reszta modelu zostaje półprzezroczysta także w ruchu (wcześniej w czasie obracania wszystko robiło się pełne, a po zatrzymaniu znów przezroczyste – migało). Szybki podgląd na czas ruchu przebudowuje się po zmianie przezroczystości i po ukryciu części, a ocena „ciężkiego modelu” nie liczy się w trakcie obracania (nie gubi płynnego obracania). W 1.54.0: ukryte części nie łapią kliknięć, blok „Ukryte” nad drzewkiem, „Pokaż poprzednio ukryte” pod prawym przyciskiem.",
+        "en": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes.",
+        "ro": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes.",
+        "de": "1.54.1: In-context part editing on large assemblies: the rest of the model stays transparent while orbiting (no more flicker between solid and transparent). Motion proxy rebuilds after transparency or visibility changes."
       }
     }
   ],
