@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-24T22:01:38Z",
+  "Updated": "2026-12-24T22:18:49Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1249,13 +1249,13 @@
       "Name": "3DPROJECTS",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.53.0",
+      "Version": "1.54.0",
       "Date": "2026-12-24",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.53.0/3DProjects.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.0/3DProjects.zip",
       "FileName": "3DProjects.zip",
-      "Sha256": "8cee7ea5a8e5e2f5ba2e33fe563f5e0c6b0bf2ff57ac0ed00d884da0d00cad8b",
-      "Size": 40275738,
+      "Sha256": "b91e87644d5f017c32d935e555cc540d785b9e42525ac7faa05d445ca080db70",
+      "Size": 40278233,
       "Args": null,
       "Launch": "3DProjects.exe",
       "UninstallName": null,
@@ -1289,10 +1289,10 @@
         "de": "Modelleditor für den 3D-Druck, offline: verschieben, drehen, skalieren, positive und negative Teile, schneiden, STL-Export."
       },
       "Changelog": {
-        "pl": "1.53.0: Okna nie zasłaniają już pasków: pasek widoków (Perspektywa, Izometria, Góra…) sam przesuwa się w wolne miejsce pola roboczego, gdy otwarte jest okno po prawej – a gdy miejsca jest mało, zmniejsza się, schodzi pod kostkę widoku albo zawija do dwóch rzędów. Komunikaty pojawiają się nad dolną krawędzią pola roboczego, obok otwartego okna, i nie zasłaniają paska stanu. Pasek stanu nie zawija się na wąskim ekranie (wybór zaznaczania i jednostek zostaje w jednym rzędzie). W 1.52.0: rolki w kreatorze przenośnika z katalogu dostępnych w Polsce, 2 tory powyżej 1600 mm, lista zakupów z dostawcami, poprawka nogi.",
-        "en": "1.53.0: Floating windows no longer cover the view bar, toasts or status bar: the view bar moves into free space of the viewport (compact, below the view cube or wrapped when space is tight); toasts stay above the viewport edge beside open windows; the status bar no longer wraps.",
-        "ro": "1.53.0: Floating windows no longer cover the view bar, toasts or status bar: the view bar moves into free space of the viewport (compact, below the view cube or wrapped when space is tight); toasts stay above the viewport edge beside open windows; the status bar no longer wraps.",
-        "de": "1.53.0: Floating windows no longer cover the view bar, toasts or status bar: the view bar moves into free space of the viewport (compact, below the view cube or wrapped when space is tight); toasts stay above the viewport edge beside open windows; the status bar no longer wraps."
+        "pl": "1.54.0: Ukryte części nie przeszkadzają już w klikaniu – klik trafia w to, co jest pod schowaną częścią (np. taśma pod osłoną). Nad drzewkiem modelu jest blok „Ukryte” z listą schowanych części (pomarańczowy, osobno – nie zasłania drzewka): klik na pozycję pokazuje ją z powrotem, są też przyciski „Cofnij ukrycie” i „Pokaż wszystkie”. Ukryte wiersze w drzewku są wyróżnione kolorem. Prawy przycisk: w kole poleceń przycisk „Pokaż poprzednio ukryte”, a w menu na pustym miejscu, w menu elementów i części drzewka – „Pokaż poprzednio ukryte” i „Pokaż wszystkie ukryte”. Ukrywanie okiem w drzewku i z menu podzespołu też trafia do historii ukryć. W 1.53.0: pasek widoków i komunikaty nie wchodzą na okna.",
+        "en": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027.",
+        "ro": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027.",
+        "de": "1.54.0: Hidden parts no longer catch clicks. A \u0027Hidden\u0027 block above the model tree lists hidden parts (click to show, undo hide, show all). Right-click wheel and menus offer \u0027Show previously hidden\u0027."
       }
     }
   ],
