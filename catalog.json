@@ -1,6 +1,6 @@
 {
   "Name": "AppsForPeople",
-  "Updated": "2026-12-24T23:01:02Z",
+  "Updated": "2026-12-24T23:19:01Z",
   "Apps": [
     {
       "Id": "rdzen",
@@ -1249,13 +1249,13 @@
       "Name": "3DPROJECTS",
       "Publisher": "AppsForPeople",
       "Category": "Narzędzia",
-      "Version": "1.54.2",
+      "Version": "1.55.0",
       "Date": "2026-12-25",
       "Type": "zip",
-      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.54.2/3DProjects.zip",
+      "Url": "https://github.com/mailforapp99-dotcom/appsforpeople/releases/download/3dprojects-v1.55.0/3DProjects.zip",
       "FileName": "3DProjects.zip",
-      "Sha256": "25b64349988684065626623e6c5d2e39493da1ed0a3683f46cad4692a4df4f37",
-      "Size": 40278442,
+      "Sha256": "0aeae4992c988d3bf35193eba0123fd0330ab5830f0ad8dc428ed912c31d21c2",
+      "Size": 40283800,
       "Args": null,
       "Launch": "3DProjects.exe",
       "UninstallName": null,
@@ -1289,10 +1289,10 @@
         "de": "Modelleditor für den 3D-Druck, offline: verschieben, drehen, skalieren, positive und negative Teile, schneiden, STL-Export."
       },
       "Changelog": {
-        "pl": "1.54.2: Model przy obracaniu wygląda tak samo jak w spoczynku: krawędzie już nie znikają na czas ruchu, ostrość obrazu się nie zmienia, a szybki podgląd ruchu ma ten sam materiał (połysk, cieniowanie) co części. Edycja w kontekście: reszta zostaje półprzezroczysta także w trakcie obracania. W 1.54.0: ukryte części nie łapią kliknięć, blok „Ukryte” nad drzewkiem, „Pokaż poprzednio ukryte” pod prawym przyciskiem.",
-        "en": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting.",
-        "ro": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting.",
-        "de": "1.54.2: The model looks the same while orbiting as at rest: edges stay visible, sharpness does not drop and the motion proxy uses the parts\u0027 material. In-context editing keeps the rest transparent while orbiting."
+        "pl": "1.55.0: Karty dokumentów jak w przeglądarce: otwarcie kolejnego pliku nie zamyka już poprzedniego – każdy model otwiera się w nowej karcie na dolnym pasku, a wszystkie zostają otwarte naraz (każda karta ma swój model, szkice, notatki, historię cofania, ukryte części i widok kamery). Klik na kartę przełącza, × albo środkowy przycisk myszy zamyka (z pytaniem o niezapisane zmiany), „+” dodaje pustą kartę, Ctrl+Tab / Ctrl+Shift+Tab – następna / poprzednia karta, Ctrl+W – zamknij kartę. Prawy przycisk na części, elemencie, podzespole z drzewa STEP albo części dużego modelu: „Otwórz w nowej karcie” – część otwiera się osobno (oryginał w złożeniu bez zmian; część z własnym plikiem otwiera się z pliku). W 1.54.2: model przy obracaniu wygląda tak samo jak w spoczynku.",
+        "en": "1.55.0: Browser-like document tabs: opening another file keeps the previous one open in its own tab (model, sketches, notes, undo history and view per tab). Ctrl+Tab, Ctrl+W, middle-click closes a tab. Right-click \u0027Open in new tab\u0027 on a part, element or sub-assembly.",
+        "ro": "1.55.0: Browser-like document tabs: opening another file keeps the previous one open in its own tab (model, sketches, notes, undo history and view per tab). Ctrl+Tab, Ctrl+W, middle-click closes a tab. Right-click \u0027Open in new tab\u0027 on a part, element or sub-assembly.",
+        "de": "1.55.0: Browser-like document tabs: opening another file keeps the previous one open in its own tab (model, sketches, notes, undo history and view per tab). Ctrl+Tab, Ctrl+W, middle-click closes a tab. Right-click \u0027Open in new tab\u0027 on a part, element or sub-assembly."
       }
     }
   ],
